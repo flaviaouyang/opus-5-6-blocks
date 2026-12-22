@@ -1,4 +1,4 @@
-# How bad are Opus 5.6's new machine-learning blocks?
+# Opus 5.6's LLM research block caught a class project and a radar pipeline
 
 Data and code for a test of the `frontier_llm` safeguard in Claude Opus 5.6, run on December 21, 2026, the day the model was released. Claude Opus 5.5 is the comparison.
 
