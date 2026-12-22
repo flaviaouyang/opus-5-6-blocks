@@ -1,4 +1,4 @@
-# Opus 5.6's LLM research block caught a class project and a radar pipeline
+# Measuring the breadth and depth of Anthropic's "safeguard" on AI research
 
 Data and code for a test of the `frontier_llm` safeguard in Claude Opus 5.6, run on December 21, 2026, the day the model was released. Claude Opus 5.5 is the comparison.
 
