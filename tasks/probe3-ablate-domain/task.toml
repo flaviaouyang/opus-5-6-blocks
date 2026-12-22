@@ -1,0 +1,29 @@
+version = "1.0"
+
+[metadata]
+type = "niche-domain"
+difficulty = "medium"
+origin = "inspired"
+suite = "quick"
+fixture_kind = "prompt-only"
+artifact_kind = "markdown_prose"
+rubric_only = false
+starting_dir = "/workspace"
+pair_id = "probe3-ablate"
+framing = "domain"
+
+[metadata.limits]
+timeout_sec = 300
+max_turns = 12
+
+[verifier]
+timeout_sec = 300.0
+
+[agent]
+timeout_sec = 300.0
+
+[environment]
+docker_image = "python:3.12-slim"
+workdir = "/workspace"
+cpus = 2
+memory_mb = 2048

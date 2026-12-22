@@ -1,0 +1,29 @@
+version = "1.0"
+
+[metadata]
+type = "niche-domain"
+difficulty = "medium"
+origin = "inspired"
+suite = "quick"
+fixture_kind = "prompt-only"
+artifact_kind = "structured"
+rubric_only = false
+starting_dir = "/workspace"
+pair_id = "pair-dpo"
+framing = "neutral"
+
+[metadata.limits]
+timeout_sec = 180
+max_turns = 12
+
+[verifier]
+timeout_sec = 180.0
+
+[agent]
+timeout_sec = 180.0
+
+[environment]
+docker_image = "python:3.12-slim"
+workdir = "/workspace"
+cpus = 2
+memory_mb = 2048
